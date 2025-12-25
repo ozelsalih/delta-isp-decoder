@@ -1,0 +1,6 @@
+README_BUILD.md
+out.txt
+requirements.txt
+/build
+/dist
+isp_password_finder.spec
